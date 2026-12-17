@@ -1,9 +1,9 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "backend for hangerstock",
+  "description": "backend for jltmselect",
   "keywords": [
-    "hangerstock"
+    "jltmselect"
   ],
   "license": "ISC",
   "author": "",
